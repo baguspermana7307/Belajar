@@ -1,5 +1,5 @@
 SIM
 EVD
 Kalkulus
-Aljabar Linear
+
 
